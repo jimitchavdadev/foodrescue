@@ -1,11 +1,8 @@
-# Development and Setup — FoodRescue: Food Surplus Redistribution (A07)
+# Development & Setup — FoodRescue
 
-**Verification Status:** `IMPLEMENTED AND VERIFIED`
-
-## 1. Environment Variables (`.env.example`)
-- None detected in static file scan.
-
-## 2. Setup Instructions (from `README.md`)
-# FoodRescue — Food Surplus Redistribution
-Coordinates surplus food listings, expiry windows, recipient matching, food-safety checklists, handover proof, and impact reporting.
-
+```bash
+npm ci
+npm run build
+npm test
+bash scripts/check_line_limit.sh
+```

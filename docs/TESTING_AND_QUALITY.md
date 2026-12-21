@@ -1,17 +1,3 @@
-# Testing and Quality — FoodRescue: Food Surplus Redistribution (A07)
+# Testing & Quality — FoodRescue
 
-**Verification Status:** `IMPLEMENTED AND VERIFIED`
-
-## 1. Test Files Detected
-- `src/rescue.spec.ts`
-
-## 2. Verified Test Execution Results
-# FoodRescue — Testing Guide
-
-```bash
-npm run build
-npm test
-```
-
-Verified result: `tsc --noEmit` passed (0 errors), Vitest `1 passed` (`src/rescue.spec.ts`).
-
+See [E2E_TEST_REPORT.md](./E2E_TEST_REPORT.md) and [CODE_QUALITY_REPORT.md](./CODE_QUALITY_REPORT.md). Verified `tsc --noEmit` (0 errors) and `vitest run` (4/4 tests passing).
