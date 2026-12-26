@@ -1,11 +1,11 @@
-# Feature Reference — FoodRescue: Food Surplus Redistribution (A07)
+# Feature Reference — FoodRescue
 
-**Verification Status:** `IMPLEMENTED AND VERIFIED`
+Verified TypeScript domain engine features:
+- `createListing` / `listAvailable` / `listAll`
+- `expireStaleListings`
+- `matchRecipients`
+- `claimListing` (structured safety checklist + state guards)
+- `confirmHandover` (handover proof)
+- `impactReport`
 
-| Component | Count / Status | Reference |
-|---|---|---|
-| Backend Endpoints | 0 detected | `API_AND_INTEGRATIONS.md` |
-| Data Models / Tables | 0 detected | `DATABASE_AND_DATA_MODEL.md` |
-| Frontend Entry / Screens | 0 detected | `FRONTEND_AND_USER_EXPERIENCE.md` |
-| Automated Test Files | 1 detected | `TESTING_AND_QUALITY.md` |
-| Overall Status | `COMPLETED` | `PROJECT_OVERVIEW.md` |
+Unimplemented layers: HTTP API, database, web UI.
