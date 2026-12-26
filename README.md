@@ -108,3 +108,7 @@ No environment variables are required.
 ## Contributing
 
 Fork or branch from `dev`, keep all source files under 200 lines (`bash scripts/check_line_limit.sh`), and ensure `npm run build` and `npm test` pass before submitting changes.
+
+## License
+
+Copyright 2026 Jimit Chavda. Licensed under the [Apache License, Version 2.0](LICENSE).
