@@ -3,6 +3,10 @@
 ```bash
 npm run build
 npm test
+bash scripts/check_line_limit.sh
 ```
 
-Verified result: `tsc --noEmit` passed (0 errors), Vitest `1 passed` (`src/rescue.spec.ts`).
+Verified on `audit/remediation`:
+- `tsc --noEmit`: 0 errors
+- `vitest run` (`src/rescue.spec.ts`): 4/4 tests passed (safety checklist, handover proof, double-claim/regression guards, listing creation/expiry/clone isolation, recipient matching)
+- `scripts/check_line_limit.sh`: passed (all `.ts`/`.sh` files <= 200 lines)
